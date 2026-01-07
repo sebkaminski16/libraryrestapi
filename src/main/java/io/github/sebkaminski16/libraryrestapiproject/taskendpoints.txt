@@ -1,0 +1,11 @@
+TASK ENDPOINTS (all basic required ones):
+
+#1 GET /readers
+#2 GET /books
+#3 POST /books/{id}/bookCopies
+#4 PATCH /bookCopies/{id}
+#5 GET /books/{id}/availability
+#6 POST /rents
+#7 PATCH /rents/{id}
+
+... + more (non-required, additional ones)
